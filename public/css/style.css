@@ -1,0 +1,131 @@
+/* ============================================================
+   Paw & Tuft: Matcha & Coral Theme
+   Shared Master Stylesheet
+   ============================================================ */
+
+:root {
+    --forest: #1E4D3B;
+    --forest-dark: #15382B;
+    --coral: #FF5A3D;
+    --coral-dark: #E04328;
+    --cream: #FFF9F2;
+    --mint: #DDF0E6;
+    --peach: #FFE2DC;
+    --ink: #1C2622;
+    --muted: #55645E;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--ink);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 2px solid #EFE6DA;
+}
+
+.navbar-brand {
+    color: var(--forest) !important;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+}
+
+.nav-link {
+    color: var(--ink) !important;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: var(--coral) !important;
+}
+
+.pt-hero {
+    background: linear-gradient(135deg, var(--forest) 0%, #26634C 65%, #2D7358 100%);
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 3rem 2.5rem;
+    box-shadow: 0 18px 40px rgba(30, 77, 59, 0.22);
+}
+
+.pt-hero h1 {
+    color: #FFFFFF !important;
+}
+
+.pt-hero .lead {
+    color: #E2F1EA !important;
+}
+
+.pt-card {
+    background-color: #FFFFFF;
+    border: 2px solid #EFE6DA;
+    border-radius: 22px;
+    box-shadow: 0 8px 20px rgba(28, 38, 34, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pt-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(28, 38, 34, 0.12);
+}
+
+.btn-coral {
+    background-color: var(--coral);
+    border: 2px solid var(--coral);
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.btn-coral:hover {
+    background-color: var(--coral-dark);
+    border-color: var(--coral-dark);
+    color: #FFFFFF;
+}
+
+.btn-matcha {
+    background-color: var(--forest);
+    border: 2px solid var(--forest);
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.btn-matcha:hover {
+    background-color: var(--forest-dark);
+    border-color: var(--forest-dark);
+    color: #FFFFFF;
+}
+
+.btn-outline-matcha {
+    background-color: #FFFFFF;
+    border: 2px solid var(--forest);
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.btn-outline-matcha:hover {
+    background-color: var(--forest);
+    border-color: var(--forest);
+    color: #FFFFFF;
+}
+
+.badge-matcha {
+    background-color: var(--mint);
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.badge-coral {
+    background-color: var(--peach);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+footer {
+    background-color: var(--forest);
+    color: #E2F1EA;
+}
+
+footer a {
+    color: #FFFFFF;
+}
